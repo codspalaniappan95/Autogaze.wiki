@@ -4,9 +4,9 @@ This GitHub repository documents the embedded systems design project for CSE237D
 ### Mentor
 Peter Tueller
 ### Team
-Hitesh Sonawala
-Ronnie Lusk
-Sivasankar Palaniappan
+Hitesh Sonawala\n
+Ronnie Lusk\n
+Sivasankar Palaniappan\n
 Sneh Shah
 
 ## **Project Overview**
