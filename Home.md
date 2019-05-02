@@ -1,1 +1,1 @@
-## ### Welcome to the Autogaze wiki!
+# **Welcome to the Autogaze wiki!**
