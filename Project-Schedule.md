@@ -1,10 +1,11 @@
 ####  High level schedule:
 
-1. Raspberry Pi interface (5/03/2019)
-2. Application (5/03/2019)
-3. 3D printed pedal block (5/17/2019)
-4. Pedal setup with Raspberry Pi and servo motors and application (5/28/2019)
-5. Report (6/6/2019)
+1. Raspberry Pi interface (5/03/2019) **Completed**
+2. Application (5/03/2019) **Completed**
+3. Combine the Raspberry Pi interface with the mobile application (5/08/2019)
+4. 3D printed pedal block (5/17/2019) 
+5. Pedal setup with Raspberry Pi and servo motors and application (5/28/2019)
+6. Report (6/6/2019)
 
 #### Milestone wise schedule:
 
